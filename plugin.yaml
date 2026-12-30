@@ -1,0 +1,12 @@
+name: citations
+version: 1.0.0
+description: "Citations from a BibTeX file: :cite[knuth84] in text and a ::: bibliography list"
+inlines:
+  cite:
+    run: [bash, ./cite.sh, cite]
+blocks:
+  bibliography:
+    void: true
+    css: .bibliography>.orna-container{padding-left:2em;text-indent:-2em;margin:.6em 0;overflow-wrap:anywhere}.bibliography p{margin:0}
+    run: [bash, ./cite.sh, bibliography]
+    js: [cited.js]
